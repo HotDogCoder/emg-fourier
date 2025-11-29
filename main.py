@@ -7,7 +7,7 @@ from PyQt5.QtCore import QTimer
 from scipy.signal import butter, filtfilt
 
 # Set up the serial connection
-serial_port = '/dev/tty.usbserial-10'  # Adjust based on your system
+serial_port = '/dev/tty.usbserial-110'  # Adjust based on your system
 baud_rate = 9600
 ser = serial.Serial(serial_port, baud_rate)
 
